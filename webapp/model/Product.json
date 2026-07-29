@@ -1,0 +1,21 @@
+{
+"ProdDetails":
+{
+"ProdId":1000,
+"ProdName":"NoteBooks",
+"Quantity":20,
+"uom": "KG"
+},
+"SupplierDetails":
+{
+"SupplierName":"Supplier1",
+"ShippedDate":"10-05-2019"
+},
+"otherDetails":
+{
+"Price":500,
+"Currency":"EUR",
+"Status": "New",
+"Dimensions": "10 X 15 X 20cm"
+}
+}

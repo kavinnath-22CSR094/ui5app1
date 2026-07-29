@@ -1,0 +1,182 @@
+<mvc:View controllerName="ui5app1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+    <!-- #Property binding-->
+
+            <!-- <VBox id="vboxDetails">
+
+                <Label id="EmployeeID" text="Employee ID:"/>
+
+                <Input type="Text" editable="false" id="txtEmpId" value="{empdetails>/ID}"/>
+
+                <Label id="EmployeeName" text="Employee Name:"/>
+
+                <Input type="Text" editable="false" id="txtEmpName" value="{empdetails>/Name}"/>
+
+                  <Label id="EmployeeDesc" text="Employee Desgn:"/>
+
+                <Input type="Text" editable="false" id="txtEmpDesc" value="{empdetails>/Desc}"/>
+
+                <Label id="EmployeeSkills" text="Employee Skills:"/>
+                
+                <Input type="Text" editable="false" id="txtEmpSkills" value="{empdetails>/Skill/0/SkillName}"/>
+
+
+            </VBox>  -->
+
+
+
+            <!-- #icon property binding exercise -->
+
+            <!-- <IconTabBar expandable="false" id="IconTabBar1">
+                <items>
+                    <IconTabFilter key="info" id="product_details" icon="sap-icon://product">
+                    <VBox id="VBox1">
+                    <Label id="ProductID" text="Product ID:"/>
+                    <Input type="Text" editable="false" id="txtProductID" value="{productdetails>/ProdDetails/ProdId}"/>
+                    <Label id="ProductName" text="Product Name:"/>
+                    <Input type="Text" editable="false" id="txtProductName" value="{productdetails>/ProdDetails/ProdName}"/>   
+                    <Label id="ProductQuantity" text="Product Quantity:"/>
+                    <Input type="Text" editable="false" id="txtProductQuantity" value="{productdetails>/ProdDetails/Quantity}"/>
+                    <Label id="ProductUOM" text="Product UOM:"/>
+                    <Input type="Text" editable="false" id="txtProductUOM" value="{productdetails>/ProdDetails/uom}"/>
+                    </VBox>
+                    </IconTabFilter>
+                    <IconTabFilter key="attachments" id="supplier_details" icon="sap-icon://attachment">
+                    <VBox id="VBox2">
+                    <Label id="SupplierName" text="Supplier Name:"/>
+                    <Input type="Text" editable="false" id="txtSupplierName" value="{productdetails>/SupplierDetails/SupplierName}"/>
+                    <Label id="ShippedDate" text="Shipped Date:"/>
+                    <Input type="Text" editable="false" id="txtShippedDate" value="{productdetails>/SupplierDetails/ShippedDate}"/>
+                    </VBox>
+                    </IconTabFilter>
+                    <IconTabFilter key="notes" id="other_details" icon="sap-icon://notes">
+                    <VBox id="VBox3">
+                    <Label id="Price" text="Price:"/>
+                    <Input type="Text" editable="false" id="txtPrice" value="{productdetails>/otherDetails/Price}"/>
+                    <Label id="Currency" text="Currency:"/>
+                    <Input type="Text" editable="false" id="txtCurrency" value="{productdetails>/otherDetails/Currency}"/>
+                    <Label id="Status" text="Status:"/>
+                    <Input type="Text" editable="false" id="txtStatus" value="{productdetails>/otherDetails/Status}"/>
+                    <Label id="Dimensions" text="Dimensions:"/>
+                    <Input type="Text" editable="false" id="txtDimensions" value="{productdetails>/otherDetails/Dimensions}"/>
+                    </VBox>
+                    </IconTabFilter>
+                    
+                </items>
+	        </IconTabBar> -->
+
+
+
+
+            <!-- #context binding or element binding -->
+
+            <!-- <List id="_IDGenList1" headerText="{Employee Details}" class="sapUiResponsiveMargin" width="auto" items="{ele_bind_emp_details>/Information}">
+            <items>
+            <ObjectListItem id="obj" type="Active" press=".onItemSelected" title="{ele_bind_emp_details>EmpID} {ele_bind_emp_details>EmpName}">
+        
+            </ObjectListItem>
+            </items>
+            </List>
+            <Panel id="empDetailsPanel" headerText="{i18n>panel4HeaderText}" class="sapUiResponsiveMargin" width="auto">
+            <l:Grid id="_IDGenGrid1" defaultSpan="L3 M6 S12" containerQuery="true">
+            <Label id="eid" text="Employee ID"/>
+            <Input type="Text" id="emp_id" editable="false" value="{ele_bind_emp_details>EmpID}"/>
+            <Label id="ename" text="Employee Name"/>
+            <Input type="Text" id="emp_name" editable="false" value="{ele_bind_emp_details>EmpName}"/>
+            <Label id="eskills" text="Employee Skills"/>
+            <Input type="Text" id="emp_skills" editable="false" value="{ele_bind_emp_details>Skill}"/>
+            <Label id="egender" text="Gender"/>
+            <Input type="Text" id="emp_gender" editable="false" value="{ele_bind_emp_details>Gender}"/>
+            </l:Grid>
+            </Panel> -->
+
+
+
+
+            <!--Aggregate binding (uses same i.e Element_Binding_Emp_Detail.json and ele_bind_emp_details(manifest.json) which is used in element binding)-->
+            
+            <!-- <List id="_IDGenList1" headerText="{Employee Details}" class="sapUiResponsiveMargin" width="auto" items="{ele_bind_emp_details>/Information}">
+                <items>
+                    <ObjectListItem id="_IDGenObjectListItem1" press=".onItemSelected" type="Active" title="{ele_bind_emp_details>EmpID} {ele_bind_emp_details>EmpName}">
+                        <ObjectAttribute id="empskill" text="{ele_bind_emp_details>Skill}" />
+                    </ObjectListItem>
+                </items>
+            </List> -->
+
+
+
+            <!--Aggregate binding exercise-->
+
+            <!-- <Table id="idProductsTable" inset="false" items="{ele_bind_emp_details>/Information}" class="sapUiResponsiveMargin" width="auto">
+                <headerToolbar>
+                    <Toolbar id="idToolbar">
+                        <Title id="id1" text="Employee Details"/>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column id="c1">
+                        <Text id="id2" text="Employee ID"/>
+                    </Column>
+                    <Column id="c2">
+                        <Text id="id3" text="Employee Name"/>
+                    </Column>
+                    <Column id="c3">
+                        <Text id="id4" text="Employee Skills"/>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem id="idColumnListItem" vAlign="Middle">
+                        <cells>
+                        
+                            <Text id="id5" text="{ele_bind_emp_details>EmpID}"/>
+                            <Text id="id6" text="{ele_bind_emp_details>EmpName}"/>
+                            <Text id="id7" text="{ele_bind_emp_details>Skill}"/>
+                        
+                        </cells>
+                    </ColumnListItem>
+                </items>
+        </Table> -->
+
+
+
+
+        <!-- #Expression binding -->
+
+        <!-- <List id="_IDGenList1" headerText="{Employee Details}" class="sapUiResponsiveMargin" width="auto" items="{ele_bind_emp_details>/Information}">
+            <items>
+                <ObjectListItem id="_IDGenObjectListItem1" press=".onItemSelected" type="Active" title="{ele_bind_emp_details>EmpID} {ele_bind_emp_details>EmpName}" number="{ele_bind_emp_details>tRating}" numberState="{=${ele_bind_emp_details>tRating}>${ele_bind_emp_details>rThreshold}?'Success':'Warning'}">
+                    <ObjectAttribute id="empskill" text="{ele_bind_emp_details>Skill}" />
+                </ObjectListItem>
+            </items>
+        </List> -->
+
+
+        <!-- Expression binding Exercise -->
+
+        <!-- <List id="listid" items="{exp_product_details>/ProdData}">
+        <items>
+        <ObjectListItem id="obj2" type="Active" title="{exp_product_details>ProdID}" number="{exp_product_details>qty}" numberState="{=${exp_product_details>qty}>100?'Success':'Warning'}">
+        <ObjectAttribute id="obj4" text="{exp_product_details>supplierdate}"/>
+        <ObjectAttribute id="obj6" text="{exp_product_details>price}"/>
+        
+        </ObjectListItem>
+        </items>
+        </List> -->
+
+
+
+        <!--Resource Model-->
+
+        <VBox id="vbox2">
+            <Text id="text1" text="{i18n>emp1}"></Text>
+            <Text id="text2" text="{i18n>cust}"></Text>
+            <Text id="text3" text="{i18n>vend}"></Text>
+        </VBox>
+
+
+    </content>
+    </Page>
+</mvc:View>

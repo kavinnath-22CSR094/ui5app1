@@ -1,0 +1,38 @@
+{
+"ProdData": [{
+"ProdId": "Prd1",
+"qty": 2000,
+"measure": "G",
+"supplier": "Supplier1",
+"supplierdate": "05-10-2019",
+"price": 20.75
+}, {
+"ProdId": "Prd2",
+"qty": 3000,
+"measure": "G",
+"supplier": "Supplier2",
+"supplierdate": "06-10-2019",
+"price": 30.75
+}, {
+"ProdId": "Prd3",
+"qty": 40,
+"measure": "KG",
+"supplier": "Supplier3",
+"supplierdate": "07-10-2019",
+"price": 40.75
+}, {
+"ProdId": "Prd4",
+"qty": 50,
+"measure": "ltr",
+"supplier": "Supplier4",
+"supplierdate": "08-10-2019",
+"price": 50.75
+}, {
+    "ProdId": "Prd5",
+"qty": 60,
+"measure": "ml",
+"supplier": "Supplier5",
+"supplierdate": "09-10-2019",
+"price": 60.75
+}]
+}
